@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+*.log
+desc.txt
+yt_transcripts.json
+get_info.py
+

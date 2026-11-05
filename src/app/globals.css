@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,400;1,700;1,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-bebas: 'Bebas Neue', cursive, sans-serif;
+  --font-caveat: 'Caveat', cursive;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #030306;
+  color: #FFFFFF;
+  overflow-x: hidden;
+  font-family: var(--font-montserrat);
+  user-select: none;
+}
+
+/* Custom scrollbar for lyrics */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 46, 147, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 46, 147, 0.7);
+}
+
+/* Apple Music style animated fluid gradient background */
+@keyframes fluid-blob {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(60px, -70px) scale(1.15);
+  }
+  66% {
+    transform: translate(-50px, 50px) scale(0.9);
+  }
+}
+
+.animate-blob-1 {
+  animation: fluid-blob 16s ease-in-out infinite alternate;
+}
+
+.animate-blob-2 {
+  animation: fluid-blob 22s ease-in-out infinite alternate-reverse;
+}
+
+.animate-blob-3 {
+  animation: fluid-blob 18s ease-in-out infinite alternate;
+}
+
+/* YJHD Cinema Film Grain Overlay */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Glow effects */
+.glow-pink-text {
+  text-shadow: 0 0 35px rgba(255, 46, 147, 0.7), 0 0 70px rgba(255, 46, 147, 0.35);
+}
+
+.glow-gold-text {
+  text-shadow: 0 0 35px rgba(251, 191, 36, 0.8), 0 0 70px rgba(245, 158, 11, 0.4);
+}
+
+.glow-box-pink {
+  box-shadow: 0 8px 32px 0 rgba(255, 46, 147, 0.25);
+}
