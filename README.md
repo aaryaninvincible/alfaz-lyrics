@@ -7,6 +7,10 @@ YouTube Video: [https://youtu.be/f_dtmr-cgwk](https://youtu.be/f_dtmr-cgwk)
 
 ---
 
+## Where to start
+
+Watch a line change from inactive to active, then resize the viewport. The screenshot below shows how the typography and emphasis work together.
+
 ## 📸 Kinetic Typographic Web Experience Screenshot
 
 <p align="center">
